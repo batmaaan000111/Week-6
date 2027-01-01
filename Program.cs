@@ -15,10 +15,13 @@ namespace AdditionCalculator
             int result = a + b;
             int difference = a - b;
             int product = a * b;
+            double division= (double)a/b;
 
             Console.WriteLine("The total is: " + result);
             Console.WriteLine("The difference is: " + difference);
             Console.WriteLine("The product is: " + product);
+            Console.WriteLine("The division is: " + division);
+
             Console.Read();
         }
     }
